@@ -25,7 +25,10 @@ My passion is transforming complex data into meaningful insights, developing aut
 
 ## Professional Projects
 
-### Monthly Transfer Dashboard
+### [Monthly Transfer Dashboard](https://github.com/taieshadsha/Monthly-Transfer-Dashboard-)
+
+[![Monthly Transfer Dashboard](https://raw.githubusercontent.com/taieshadsha/Monthly-Transfer-Dashboard-/main/executive-overview.webp)](https://github.com/taieshadsha/Monthly-Transfer-Dashboard-)
+
 Five-year financial trend analysis, fund performance, and year-over-year comparisons.
 
 **Tools:** Power BI, Power Query, DAX
