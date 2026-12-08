@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=183D32&height=220&section=header&text=Taiesha%20Brown&fontSize=48&fontColor=EEE8DC&desc=Finance%20%7C%20Analytics%20%7C%20Innovation&descSize=20&descAlignY=70" width="100%"/>
@@ -29,53 +28,68 @@ My passion is transforming complex data into meaningful insights, developing aut
 
 [![Monthly Transfer Dashboard](https://raw.githubusercontent.com/taieshadsha/Monthly-Transfer-Dashboard-/main/executive-overview.webp)](https://github.com/taieshadsha/Monthly-Transfer-Dashboard-)
 
-Five-year financial trend analysis, fund performance, and year-over-year comparisons.
+Multi-year financial trend analysis, fund performance monitoring, and year-over-year comparisons.
 
 **Tools:** Power BI, Power Query, DAX
 
-### Cost Center Verification Dashboard
-Automated financial reporting, budget monitoring, revenue and expense analysis, and commitment tracking.
+---
+
+### [Cost Center Verification Dashboard](https://github.com/taieshadsha/Cost-Center-Verification-Dashboard)
+
+[![Cost Center Verification Dashboard](https://raw.githubusercontent.com/taieshadsha/Cost-Center-Verification-Dashboard/main/cost-center-overview.webp)](https://github.com/taieshadsha/Cost-Center-Verification-Dashboard)
+
+Automated financial reporting, budget monitoring, expenditure analysis, and commitment tracking. Reduced manual reporting time by over 98%.
 
 **Tools:** Power BI, Power Query, DAX
+
+
 
 ---
 
 ## Academic Projects
 
-| Project | Analytical Method |
-| --- | --- |
-| Market Basket Analysis | Apriori Algorithm |
-| Customer Segmentation | K-Means Clustering |
-| Heart Disease Prediction | Logistic Regression & Decision Trees |
-| Customer Sentiment Analysis | Text Mining & Sentiment Analysis |
+### [Online Retail Association Analysis](https://github.com/taieshadsha/Online-Retail-Association-Analysis)
+
+Market basket analysis using the Apriori algorithm to identify customer purchasing patterns and cross-selling opportunities.
+
+- Analyzed 19,960 unique transactions.
+- Generated 825 association rules.
+- Identified a purchasing relationship with 94.42% confidence.
+
+**Tools:** R, RStudio, R Markdown, arules
 
 ---
 
-## Technical Toolkit
+### [Healthcare Analytics](https://github.com/taieshadsha/Healthcare-Analytics)
 
-<div align="center">
+Predictive analysis of heart disease using logistic regression and classification trees.
 
-![Power BI](https://img.shields.io/badge/Power_BI-183D32?style=for-the-badge&logo=powerbi&logoColor=white)
-![R](https://img.shields.io/badge/R-547960?style=for-the-badge&logo=r&logoColor=white)
+- Evaluated model accuracy, sensitivity, and specificity.
+- Compared predictive model performance.
+- Developed recommendations based on analytical findings.
+
+**Tools:** R, RStudio, R Markdown, Machine Learning
+
+---
+
+## Technical Skills
+
+![Power BI](https://img.shields.io/badge/Power_BI-183D32?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-50735F?style=for-the-badge)
 ![Excel](https://img.shields.io/badge/Excel-183D32?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-547960?style=for-the-badge)
-![DAX](https://img.shields.io/badge/DAX-183D32?style=for-the-badge)
-![Tableau](https://img.shields.io/badge/Tableau-547960?style=for-the-badge&logo=tableau&logoColor=white)
-
-</div>
-
----
+![DAX](https://img.shields.io/badge/DAX-50735F?style=for-the-badge)
+![R](https://img.shields.io/badge/R-183D32?style=for-the-badge)
+![RStudio](https://img.shields.io/badge/RStudio-50735F?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-183D32?style=for-the-badge)
 
 ## Education
 
-- **MS Business Analytics** — University of Houston (In Progress)
-- **Master of Business Administration** — LeTourneau University
-- **BBA in Accounting** — Jarvis Christian College
+- **MS, Business Analytics** — University of Houston (In Progress)
+- **MBA** — LeTourneau University
+- **BBA, Accounting** — Jarvis Christian College
 
-<div align="center">
+## Areas of Interest
 
-*Continuous learning. Meaningful insights. Measurable impact.*
+Financial Analytics | Business Intelligence | Process Automation | Predictive Analytics | Data Visualization | Cybersecurity
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=183D32&height=100&section=footer" width="100%"/>
-
-</div>
